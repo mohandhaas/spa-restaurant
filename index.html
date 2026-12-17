@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Restaurant</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header class="header">
+                <h1>SPA Restaurant</h1>
+                <p>Welcome to SPA Restaurant</p>
+            </header>
+            <section>
+                <nav class="navbar">
+                    <a href="home.html">Home</a>
+                    <a href="cof.html">Customer order form</a>
+                    <a href="contactUs.html">Contact Us</a>
+                </nav>
+            </section> 
+            <main>
+                <section class="menu">    
+                    <h1>Our Menu</h1>
+                    <ul class="menu-grid">
+                        <li>Idli</li>
+                        <li>Dosa</li>
+                        <li>Vada</li>
+                    </ul>
+                </section>
+                <section>
+                    <div>
+                            <form class="form">
+                                <label for="customerName">Customer name:</label>
+                                <input type="text" id="customerName" name="customerName">
+
+                                <label for="phoneNumber">Phone number:</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber">
+
+                                <label for="menu">Select Menu</label>
+                                <select name="menu" id="menu">
+                                    <option value="Idli">Idli</option>
+                                    <option value="Dosa">Dosa</option>
+                                    <option value="Vada">Vada</option>
+                                </select>
+
+                                <label for="qty">Quantity:</label>
+                                <input type="number" id="qty" name="qty">
+
+                                <button type="submit">Submit</button>
+                            </form>
+                    </div>
+                </section>
+            </main>
+            <footer>
+                <p>@Copyright 2026 SPA Restaurant</p>
+            </footer>
+        </div>
+        
+    </body>
+</html>
